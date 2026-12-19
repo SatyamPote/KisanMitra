@@ -1,0 +1,4 @@
+transformers>=4.45
+torch
+accelerate
+gradio>=4.44
