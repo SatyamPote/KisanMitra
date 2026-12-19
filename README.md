@@ -46,10 +46,10 @@ Hugging Face model + free Gradio Space demo
 | Safety / referral mention rate | _fill in_ | _fill in_ |
 
 ## Links
-- Model: https://huggingface.co/YOUR_HF_USERNAME/KisanMitra-1.5B
-- Demo: https://huggingface.co/spaces/YOUR_HF_USERNAME/KisanMitra
-- Dataset + notebook: Kaggle (see submission)
-
+- Hugging Face: https://huggingface.co/satu1234/KisanMitra
+- Kaggle: https://www.kaggle.com/satyampote
+- LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7539942645985443841/
+- HackCulture submission: Adaptive Intelligence Challenge by Adaption x HackCulture
 ## Disclaimer
 KisanMitra gives general guidance only. Always follow pesticide label doses and confirm with your local
 Krishi Vigyan Kendra (KVK) or the Kisan Call Centre (1800-180-1551).
